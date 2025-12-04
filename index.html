@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Veggie Delights | Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <video autoplay muted loop id="bg-video">
+    <source src="https://media.istockphoto.com/id/1411426909/video/super-slow-motion-of-rotating-dry-spices.mp4?s=mp4-640x640-is&k=20&c=GszMAoaxCGl_Gg54YeTTME_16X5_NS9RO9eQzzOLP6s=" type="video/mp4">
+  </video>
+  <div class="overlay"></div>
+
+  <header>
+    <h2 class="logo">Veggie Delights</h2>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="indian.html">Indian</a></li>
+        <li><a href="global.html">Global</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Welcome to Veggie Delights 🌿</h1>
+      <p>Cozy up to comforting flavors from around the world.</p>
+      <br>
+      <a href="indian.html" class="btn">Start Exploring</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Veggie Delights </p>
+  </footer>
+   <script>
+    const menuBtn = document.querySelector('.menu-btn');
+    const header = document.querySelector('header');
+    const navLinks = document.querySelectorAll('nav a');
+
+    menuBtn.addEventListener('click', () => {
+      const expanded = menuBtn.getAttribute('aria-expanded') === 'true';
+      menuBtn.setAttribute('aria-expanded', String(!expanded));
+      header.classList.toggle('open');
+    });
+
+    // close menu on link click (mobile)
+    navLinks.forEach(link => link.addEventListener('click', () => {
+      header.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded', 'false');
+    }));
+  </script>
+
+</body>
+</html>
+

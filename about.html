@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Veggie Delights</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="subpage">
+
+  <!-- Background Video -->
+  <video autoplay muted loop id="bg-video">
+    <source src="https://www.shutterstock.com/shutterstock/videos/1109753317/preview/stock-footage-a-delicious-combination-grilled-salmon-fillet-and-fresh-sesame-salad-footage-for-background.webm" type="video/mp4">
+  </video>
+  <div class="overlay maroon"></div>
+
+  <!-- Header -->
+  <header>
+    <h2 class="logo">Veggie Delights</h2>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="indian.html">Indian</a></li>
+        <li><a href="global.html">Global</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- About Section -->
+  <section class="content about">
+    <h1>About Veggie Delights 🍅</h1>
+    <p class="intro">
+      Veggie Delights is more than just a recipe collection — it's a cozy corner for food lovers
+      who believe that warmth and flavor can be found in every vegetarian bite.
+    </p>
+        <h2>Meet our Team </h2>
+
+        <p style="text-align:center; font-size:16px; color:#100a0a; max-width:700px; margin:auto;">
+            This recipe booklet website is a collaborative effort of our amazing team. Each member contributed with dedication to bring this project to life.
+        </p>
+
+        <div class="team-box">
+            <div class="member">
+                <div class="role">Project Lead</div>
+                <div class="name">Sejal</div>
+                <div class="desc">Lead the entire project, designed website structure, wrote most recipe content, and managed team workflow.</div>
+            </div>
+
+            <div class="member">
+                <div class="role">UI/UX Designer</div>
+                <div class="name">Saksham Thakur</div>
+                <div class="desc">Designed the user interface, color themes, and layout for a smooth cooking–recipe browsing experience.</div>
+            </div>
+
+            <div class="member">
+                <div class="role">Frontend Developer</div>
+                <div class="name">Mukul Dev Verma</div>
+                <div class="desc">Developed responsive pages, implemented animations, and made recipe cards functional.</div>
+            </div>
+
+            <div class="member">
+                <div class="role">Content Researcher</div>
+                <div class="name">Jatin Chandel</div>
+                <div class="desc">Collected recipes, verified accuracy, and helped build engaging descriptions and cooking tips.</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+
+    
+      </div>
+    </div>
+    <div class="view-all">
+  <a href="contact.html" class="btn">Next</a>
+</div>
+  </section>
+  <footer><p>© 2025 Veggie Delights | </p></footer>
+  <script>
+    const menuBtn = document.querySelector('.menu-btn');
+    const header = document.querySelector('header');
+    const navLinks = document.querySelectorAll('nav a');
+
+    menuBtn.addEventListener('click', () => {
+      const expanded = menuBtn.getAttribute('aria-expanded') === 'true';
+      menuBtn.setAttribute('aria-expanded', String(!expanded));
+      header.classList.toggle('open');
+    });
+
+    navLinks.forEach(link => link.addEventListener('click', () => {
+      header.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded', 'false');
+    }));
+  </script>
+
+</body>
+</html>

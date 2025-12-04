@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Veggie Delights</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="subpage contact-page">
+
+  <!-- Background Image -->
+  <div class="bg-image"></div>
+  <div class="overlay red"></div>
+
+  <!-- Header -->
+  <header>
+    <h2 class="logo">Veggie Delights</h2>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="indian.html">Indian</a></li>
+        <li><a href="global.html">Global</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Contact Section -->
+  <section class="content contact">
+    <h1>Contact Us ☕</h1>
+    <p>We’d love to hear from you! Share your thoughts, recipes, or feedback below.</p>
+
+    <form class="contact-form">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message..." required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </section>
+   
+  <footer><p>© 2025 Veggie Delights |</p></footer>
+  <script>
+document.addEventListener("DOMContentLoaded", function () {
+  const form = document.querySelector(".contact-form");
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault(); // Stop actual page reload
+
+    const name = form.querySelector("input[type='text']").value.trim();
+    const email = form.querySelector("input[type='email']").value.trim();
+    const message = form.querySelector("textarea").value.trim();
+
+    // Basic Validation
+    if (name === "" || email === "" || message === "") {
+      alert("Please fill out all fields.");
+      return;
+    }
+
+    // Email Format Check
+    const emailPattern = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
+    if (!emailPattern.test(email)) {
+      alert("Please enter a valid email address.");
+      return;
+    }
+
+    // Success Message
+    alert("Thank you! Your message has been sent successfully. 😊");
+
+    // Reset Form
+    form.reset();
+  });
+});
+  </script>
+
+</body>
+</html>
